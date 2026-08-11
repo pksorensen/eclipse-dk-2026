@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+/*
+ * This site is deliberately single-theme: it is a night sky at 20:03 with the
+ * sun 5° above the horizon, and a light variant would fight the subject. So the
+ * ground and every colour are painted explicitly rather than inherited.
+ */
+:root {
+    --brand-orange: #f87f2e;
+
+    --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+    --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@theme inline {
+    --font-sans: var(--font-sans);
+    --font-mono: var(--font-mono);
+}
+
+html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    /* The variants own their own scroll containers and fixed overlays; a stray
+       horizontal scrollbar on a phone would let the layout drift sideways. */
+    overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

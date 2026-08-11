@@ -1,0 +1,29 @@
+{
+    "name": "eclipse-dk-2026",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Solformørkelsen over Danmark 12. august 2026 — præcise klokkeslæt for din adresse",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint .",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "astronomy-engine": "^2.1.19",
+        "lucide-react": "^0.513.0",
+        "maplibre-gl": "^5.24.0",
+        "next": "^16.3.0",
+        "react": "^19.2.7",
+        "react-dom": "^19.2.7"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4.3.2",
+        "@types/node": "^24.0.3",
+        "@types/react": "19.2.17",
+        "@types/react-dom": "19.2.3",
+        "tailwindcss": "^4.3.2",
+        "typescript": "^5.8.3"
+    }
+}
