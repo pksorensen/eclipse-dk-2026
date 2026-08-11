@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <!-- Solen med Månens bid — geometrien ved maksimum den 12. august 2026:
+         83,5 % dækket areal svarer til en centerafstand på 0,26·r. -->
+    <defs>
+        <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff6e5" />
+            <stop offset="55%" stop-color="#ffc861" />
+            <stop offset="100%" stop-color="#f87f2e" />
+        </radialGradient>
+        <mask id="bite">
+            <rect width="64" height="64" fill="black" />
+            <circle cx="32" cy="32" r="24" fill="white" />
+            <circle cx="28" cy="28" r="25" fill="black" />
+        </mask>
+    </defs>
+    <rect width="64" height="64" fill="#000" />
+    <g mask="url(#bite)">
+        <circle cx="32" cy="32" r="24" fill="url(#sun)" />
+    </g>
+</svg>
